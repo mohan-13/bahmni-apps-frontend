@@ -244,7 +244,7 @@ const SelectedMedicationItem: React.FC<SelectedMedicationItemProps> =
               hideLabel
               onChange={(_, { value }) => {
                 const numericValue = parseFloat(value.toString());
-                if (!isNaN(numericValue)) {
+                if (!Number.isNaN(numericValue)) {
                   updateDosage(id, numericValue);
                 }
               }}
@@ -313,7 +313,7 @@ const SelectedMedicationItem: React.FC<SelectedMedicationItemProps> =
               value={duration}
               onChange={(_, { value }) => {
                 const numericValue = parseFloat(value.toString());
-                if (!isNaN(numericValue)) {
+                if (!Number.isNaN(numericValue)) {
                   updateDuration(id, numericValue);
                 }
               }}
